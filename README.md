@@ -1,6 +1,6 @@
 # GrainSight
 
-Batch analysis of polycrystalline grains in SEM TIFF images. The pipeline uses pretrained [Cellpose](https://github.com/MouseLand/cellpose) (cpsam_v2) to segment images, filters edge and small objects, then measures equivalent circular diameter, area, perimeter and roundness. Inspect the overlays before interpreting results. Segmentation quality depends on image contrast, grain size and acquisition conditions.
+Batch analysis of polycrystalline grains in SEM TIFF images. The pipeline extends the pretrained [Cellpose](https://github.com/MouseLand/cellpose) (cpsam_v2) to ceramic SEM images by mitigating contrast, segmenting images, filtering edge and small objects, then measuring equivalent circular diameter, area, perimeter and roundness. Inspect the overlays before interpreting results. Segmentation quality depends on image contrast, grain size and acquisition conditions.
 
 ## Try the notebook
 Open GrainSight.ipynb in Google Colab and run all cells in a fresh session. The default synthetic test requires no upload. Set USE_UPLOAD to True to analyze one authorized TIFF with known scale. A GPU is optional. First run needs internet access for packages and model weights. The notebook contains a snapshot of the pipeline. Update it if the script changes.
