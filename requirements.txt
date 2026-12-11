@@ -1,0 +1,9 @@
+cellpose>=4.2,<5
+torch
+numpy
+pandas
+matplotlib
+tifffile
+imagecodecs
+scikit-image
+scipy
